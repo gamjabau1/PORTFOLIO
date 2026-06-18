@@ -214,7 +214,7 @@ export default function App() {
           
           {/* Big Typography Brand Grid */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
-            <div className="lg:col-span-8 space-y-4">
+            <div className="lg:col-span-7 space-y-4">
               <h1 className="text-7xl sm:text-8xl md:text-9xl font-display font-black tracking-tighter text-slate-900 leading-none select-none">
                 Sunju
               </h1>
@@ -223,17 +223,15 @@ export default function App() {
               </p>
             </div>
 
-            {/* Profile circular graphic avatar with custom healthcare SVG */}
-            <div className="lg:col-span-4 flex justify-start lg:justify-end">
-              <div className="relative w-44 h-44 rounded-full border-4 border-white p-2 bg-slate-100/80 shadow-md flex items-center justify-center overflow-hidden">
-                <svg viewBox="0 0 100 100" className="w-full h-full text-slate-800 opacity-95">
-                  <circle cx="50" cy="38" r="16" fill="currentColor" opacity="0.1" />
-                  <path d="M50,18 C40,18 36,24 36,34 C36,44 42,48 50,48 C58,48 64,44 64,34 C64,24 60,18 50,18 Z" fill="currentColor" />
-                  <path d="M50,54 C32,54 22,64 22,78 L78,78 C78,64 68,54 50,54 Z" fill="currentColor" />
-                  {/* Clean nursing cross in indigo-500 to match the theme accent */}
-                  <rect x="42" y="32" width="16" height="4" fill="#6366f1" transform="rotate(90, 50, 34)" />
-                  <rect x="42" y="32" width="16" height="4" fill="#6366f1" />
-                </svg>
+            {/* Profile circular graphic avatar with loaded image and centered positioning inside column block */}
+            <div className="lg:col-span-5 flex justify-start lg:justify-center">
+              <div className="relative w-44 h-44 rounded-full border-4 border-white shadow-md overflow-hidden bg-slate-100 flex items-center justify-center">
+                <img 
+                  src="https://raw.githubusercontent.com/gamjabau1/PORTFOLIO/246ed54ab7813c5951f1ef74a2e949418a1b39df/%EC%9C%A0%EC%84%A0%EC%A3%BC1.jpg" 
+                  alt="YOU SUN JU" 
+                  className="w-full h-full object-cover"
+                  referrerPolicy="no-referrer"
+                />
                 <div className="absolute bottom-2 bg-indigo-600 text-white text-[9px] font-mono px-2 py-0.5 rounded-full uppercase tracking-widest font-bold shadow-sm">
                   YOU SUN JU
                 </div>
