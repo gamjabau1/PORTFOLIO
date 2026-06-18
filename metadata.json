@@ -1,0 +1,6 @@
+{
+  "name": "유선주 포트폴리오",
+  "description": "서울청덕초등학교 초등 보건교사 유선주의 학부모 소통, 응급처치, 보건교육 및 행정 자동화 역량을 담은 고품격 포트폴리오",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
